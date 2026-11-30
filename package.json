@@ -1,0 +1,34 @@
+{
+  "name": "cli-ocean",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time procedural 3D underwater terminal animation engine with TrueColor 24-bit rendering and articulated marine fauna",
+  "type": "module",
+  "author": "Jonatan Lins",
+  "repository": "jonatanlins/cli-ocean",
+  "bin": {
+    "cli-ocean": "./bin/cli-ocean.mjs"
+  },
+  "scripts": {
+    "start": "node bin/cli-ocean.mjs",
+    "test": "node test/verify.mjs",
+    "bench": "node bin/cli-ocean.mjs --benchmark 120 --seed 42",
+    "preview": "node test/preview.mjs",
+    "record:demo": "bash scripts/render-media.sh",
+    "record:social": "nix run nixpkgs#vhs -- scripts/social-preview.tape"
+  },
+  "keywords": [
+    "ascii",
+    "terminal",
+    "3d",
+    "procedural",
+    "ocean",
+    "truecolor",
+    "cli",
+    "nodejs"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
